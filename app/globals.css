@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #06090d;
+  color: #e8eaed;
+  min-height: 100%;
+}
+
+body {
+  background-image:
+    radial-gradient(1200px 600px at 80% -10%, rgba(255, 90, 31, 0.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 20%, rgba(99, 102, 241, 0.08), transparent 60%),
+    linear-gradient(180deg, #06090d 0%, #06090d 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle dotted grid backdrop. */
+.bg-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Scrollbar polish for dark UI. */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Selection color. */
+::selection {
+  background: rgba(255, 90, 31, 0.35);
+  color: #fff;
+}
+
+/* Reusable utility classes. */
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm;
+  }
+  .card-hover {
+    @apply transition-colors hover:bg-white/[0.05] hover:border-white/20;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-mimo-500 text-white hover:bg-mimo-400 shadow-[0_8px_30px_rgba(255,90,31,0.25)];
+  }
+  .btn-ghost {
+    @apply btn border border-white/15 bg-white/[0.02] text-ink-100 hover:bg-white/[0.06] hover:text-white;
+  }
+  .input {
+    @apply w-full rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-sm text-ink-50 placeholder:text-ink-400 outline-none transition-colors focus:border-mimo-400/60 focus:bg-white/[0.05];
+  }
+  .label {
+    @apply text-xs font-medium uppercase tracking-wider text-ink-300;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+  .prose-mimo {
+    @apply prose prose-invert max-w-none prose-pre:bg-black/40 prose-pre:border prose-pre:border-white/10 prose-code:text-mimo-200;
+  }
+}
+
+/* Markdown / message rendering helpers. */
+.md-body p { @apply my-2 leading-relaxed; }
+.md-body ul, .md-body ol { @apply my-2 ml-5 list-outside space-y-1; }
+.md-body ul { @apply list-disc; }
+.md-body ol { @apply list-decimal; }
+.md-body h1 { @apply mt-5 mb-2 text-xl font-semibold; }
+.md-body h2 { @apply mt-5 mb-2 text-lg font-semibold; }
+.md-body h3 { @apply mt-4 mb-2 text-base font-semibold; }
+.md-body code:not(pre code) {
+  @apply rounded bg-white/[0.07] px-1.5 py-0.5 font-mono text-[0.85em] text-mimo-200;
+}
+.md-body pre {
+  @apply my-3 overflow-x-auto rounded-xl border border-white/10 bg-black/40 p-0;
+}
+.md-body pre > div { @apply !bg-transparent; }
+.md-body a { @apply text-mimo-300 underline-offset-2 hover:underline; }
+.md-body blockquote { @apply border-l-2 border-mimo-400/50 pl-3 italic text-ink-200; }
+.md-body table { @apply my-3 w-full border-collapse text-sm; }
+.md-body th, .md-body td { @apply border border-white/10 px-2 py-1.5; }
+.md-body th { @apply bg-white/[0.04] text-left; }
