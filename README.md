@@ -87,7 +87,7 @@ mimo-forge/
 ### Local dev
 
 ```bash
-git clone https://github.com/<you>/mimo-forge.git
+git clone https://github.com/daffafirmansyah/Mimo-forge.git
 cd mimo-forge
 npm install
 npm run dev
@@ -211,7 +211,7 @@ MiMo Forge 不是又一个换了 Base URL 的 ChatGPT 套壳。它的每一个�
 ### 快速开始
 
 ```bash
-git clone https://github.com/<you>/mimo-forge.git
+git clone https://github.com/daffafirmansyah/Mimo-forge.git
 cd mimo-forge
 npm install
 npm run dev

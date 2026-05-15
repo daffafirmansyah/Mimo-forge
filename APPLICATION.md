@@ -5,7 +5,7 @@
 
 - **Project**: MiMo Forge — a reasoning-native AI workbench, purpose-built for Xiaomi MiMo V2.5
 - **Live demo**: `https://mimo-forge.netlify.app/` *(BYOK — bring your own MiMo key)*
-- **Source**: `https://github.com/<you>/mimo-forge`  *(MIT License)*
+- **Source**: `https://github.com/daffafirmansyah/Mimo-forge`  *(MIT License)*
 - **Stack**: Next.js 14 · TypeScript · Tailwind · zero external SDKs · OpenAI-compatible direct integration
 - **Models exercised**: `mimo-v2-flash`, `mimo-v2-pro`, `mimo-v2-omni`
 - **MiMo-specific surfaces**: streaming `reasoning_content`, 1M-token Pro context, three-tier model arena, `reasoning_tokens` accounting
@@ -55,7 +55,7 @@ MiMo Forge has four primary surfaces:
 ### Proof materials
 
 - **Live demo**: `https://mimo-forge.netlify.app/`  *(no signup, BYOK)*
-- **Source code**: `https://github.com/<you>/mimo-forge`  *(MIT)*
+- **Source code**: `https://github.com/daffafirmansyah/Mimo-forge`  *(MIT)*
 - **Screenshots / GIF**: in repo under `docs/screens/` (landing, Studio streaming reasoning, Arena, Prompt Library)
 - **Stack proof**: 100% direct fetch to `api.xiaomimimo.com/v1` — no LangChain, no Vercel AI SDK, no OpenAI SDK
 - **Code proof**: `app/api/chat/route.ts` is a 90-line stateless SSE proxy; `lib/mimo.ts` is a typed MiMo client
@@ -135,7 +135,7 @@ MiMo V2.5 is a flagship reasoning-native model family. It deserves a workbench t
 ### 证明材料
 
 - **Live Demo**：`https://mimo-forge.netlify.app/` （免注册，自带 Key 即用）
-- **开源仓库**：`https://github.com/<you>/mimo-forge` （MIT）
+- **开源仓库**：`https://github.com/daffafirmansyah/Mimo-forge` （MIT）
 - **截图 / GIF**：仓库 `docs/screens/` 目录
 - **技术证据**：100% 直连 `api.xiaomimimo.com/v1`，未使用 LangChain / Vercel AI SDK / OpenAI SDK 等任何中间件
 - **代码证据**：`app/api/chat/route.ts` 仅 90 行，是一个无状态 SSE 代理；`lib/mimo.ts` 是一个 TypeScript 类型化 MiMo 客户端
@@ -175,8 +175,8 @@ MiMo V2.5 是国产推理大模型中的旗舰产品，它值得一个把它当�
 
 ## Appendix — Submission checklist
 
-- [ ] Final live demo URL inserted (replace `<you>` and Netlify subdomain)
-- [ ] Final GitHub URL inserted
+- [x] GitHub URL: https://github.com/daffafirmansyah/Mimo-forge
+- [ ] Final live demo URL inserted (after Netlify deploy)
 - [ ] At least 3 screenshots committed under `docs/screens/`
 - [ ] Demo session video / GIF (optional but recommended)
 - [ ] Author name + contact email + GitHub handle filled in
