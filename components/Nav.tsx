@@ -51,7 +51,7 @@ export function Nav() {
 
         <div className="flex items-center gap-2">
           <a
-            href="https://github.com/"
+            href="https://github.com/daffafirmansyah/Mimo-forge"
             target="_blank"
             rel="noreferrer"
             className="btn-ghost hidden sm:inline-flex"

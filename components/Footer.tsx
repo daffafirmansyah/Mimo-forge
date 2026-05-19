@@ -53,7 +53,7 @@ export function Footer() {
             <div className="label">Project</div>
             <ul className="mt-3 space-y-2 text-sm text-ink-200">
               <li>
-                <a className="inline-flex items-center gap-1 hover:text-white" href="https://github.com/" target="_blank" rel="noreferrer">
+                <a className="inline-flex items-center gap-1 hover:text-white" href="https://github.com/daffafirmansyah/Mimo-forge" target="_blank" rel="noreferrer">
                   <Github className="h-3.5 w-3.5" /> Source
                 </a>
               </li>
