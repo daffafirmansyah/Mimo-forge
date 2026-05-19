@@ -65,7 +65,7 @@ function Hero() {
               <Sparkles className="h-4 w-4" /> Open the Studio
             </Link>
             <a
-              href="https://github.com/"
+              href="https://github.com/daffafirmansyah/Mimo-forge"
               target="_blank"
               rel="noreferrer"
               className="btn-ghost px-5 py-2.5 text-sm"
